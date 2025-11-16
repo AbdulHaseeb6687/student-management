@@ -27,20 +27,21 @@ $(document).ready(function () {
 });
 
 function loadData() {
-  $.ajax({
-    url: "http://192.155.90.208/students.json",
-    method: "GET",
-    dataType: "json"
-  })
-  .done(function(data) {
-    students = data.students || [];
-    finalizeLoad();
-    alert("Data loaded successfully from server.");
-  })
-  .fail(function() {
-    $('#studentTableContainer').html('<p class="text-danger">Failed to load student data.</p>');
-  });
+    $.ajax({
+        url: "students.json",      // local JSON file
+        method: "GET",
+        dataType: "json"
+    })
+    .done(function(data) {
+        students = data.students || [];
+        finalizeLoad();
+        alert("Data loaded successfully from local students.json.");
+    })
+    .fail(function() {
+        $('#studentTableContainer').html('<p class="text-danger">Failed to load student data.</p>');
+    });
 }
+
 
 function finalizeLoad() {
   loadCountries();
