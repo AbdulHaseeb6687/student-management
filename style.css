@@ -1,0 +1,26 @@
+body {
+    padding: 20px;
+    background-color: #f8f9fa;
+  }
+  .cell {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    min-height: 200px;
+  }
+  .cell h4 {
+    margin-bottom: 20px;
+    color: #333;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+  }
+  table {
+    font-size: 14px;
+  }
+  .action-links a {
+    margin: 0 5px;
+    cursor: pointer;
+  }
+  

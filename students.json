@@ -1,0 +1,12 @@
+{
+    "students": [
+      {"name":"Alice","gender":"Female","country":"Canada","city":"Toronto"},
+      {"name":"Bob","gender":"Male","country":"Canada","city":"Toronto"},
+      {"name":"Charlie","gender":"Male","country":"United Kingdom","city":"London"},
+      {"name":"Danial","gender":"Male","country":"United Kingdom","city":"Manchester"},
+      {"name":"Aamir","gender":"Male","country":"Germany","city":"Berlin"},
+      {"name":"Diana","gender":"Female","country":"Australia","city":"Sydney"},
+      {"name":"Eva","gender":"Female","country":"Germany","city":"Berlin"}
+    ]
+  }
+  

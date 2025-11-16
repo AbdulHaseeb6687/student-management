@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Management System</title>
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container-fluid">
+    <h1 class="text-center mb-4">Student Management System</h1>
+    <div class="row">
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="cell">
+          <h4>Filter by Country</h4>
+          <div class="mb-3">
+            <label for="countryDropdown" class="form-label">Select Country:</label>
+            <select id="countryDropdown" class="form-select">
+              <option value="">-- Select Country --</option>
+            </select>
+          </div>
+          <button id="loadDataBtn" class="btn btn-primary w-100">Load Data</button>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="cell">
+          <h4>Student List</h4>
+          <div id="studentTableContainer">
+            <p class="text-muted">Click "Load Data" to fetch students</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="cell">
+          <h4>Update Student</h4>
+          <form id="updateForm">
+            <div class="mb-3">
+              <label for="studentName" class="form-label">Name:</label>
+              <input type="text" id="studentName" class="form-control" readonly>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Gender:</label>
+              <div>
+                <label class="form-check-label me-3">
+                  <input type="radio" class="form-check-input" name="gender" value="Male"> Male
+                </label>
+                <label class="form-check-label">
+                  <input type="radio" class="form-check-input" name="gender" value="Female"> Female
+                </label>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="studentCountry" class="form-label">Country:</label>
+              <select id="studentCountry" class="form-select">
+                <option value="">-- Select Country --</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label for="studentCity" class="form-label">City:</label>
+              <select id="studentCity" class="form-select">
+                <option value="">-- Select City --</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-success w-100">Submit</button>
+          </form>
+          <p class="text-muted mt-3" id="formMessage">Select a student to update</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="cell">
+          <h4>Statistics</h4>
+          <div id="statsContainer">
+            <p class="text-muted">Load data to see statistics</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
